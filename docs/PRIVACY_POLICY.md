@@ -1,128 +1,74 @@
 # VideoVault Privacy Policy
 
-**Effective date:** July 16, 2026  
-**Last updated:** August 19, 2026
+**Effective date:** December 24, 2026  
+**Last updated:** December 24, 2026
 
-> VideoVault is designed to process your media locally. VideoVault does not operate a developer server that receives or stores your videos, audio files, recordings, playlists, backup contents, or browsing history.
+VideoVault helps you create short videos with AI assistance and, only when you choose, post them to platforms you connect, such as TikTok, Instagram, and YouTube. Some features work entirely on your device; AI generation and platform posting use our servers and third-party services as described below. Features described here may not be available in every version of the app.
 
-## 1. Scope
+## 1. What stays on your device
 
-This Privacy Policy explains how VideoVault: Media Player (“VideoVault,” “the app,” “we,” or “us”) handles information when you use VideoVault 1.0.1, contact support, or purchase Lifetime Pro.
+Imported media, playlists, recordings, projects, and finished videos are stored in the app's local storage on your device. Video editing and final video composition happen on your device. We do not automatically upload your media library, and we do not sell your personal information.
 
-VideoVault does not require an account or sign-in.
+## 2. AI generation
 
-## 2. Media and app data stored on your device
+When you ask VideoVault to generate a video, the inputs needed for that request — such as your topic or script text, selected style, voice and music choices, and any product photos you provide for a product video — are sent over an encrypted connection to our server, which forwards them to third-party AI service providers that generate the script, images, voiceover, and music. The generated assets are returned to your device, where the final video is composed.
 
-Imported video and audio media are primarily processed locally on your device. VideoVault stores imported media, generated media, recordings, playlists, thumbnails, preferences, and related metadata inside the app’s local storage on your device.
+- We use these inputs only to produce the video you requested, operate the service, prevent abuse, and keep the records needed for quota and billing.
+- Third-party AI providers process the inputs under their own terms and privacy policies. Do not submit content you do not have the right to use, or sensitive personal information, as generation input.
+- Generation inputs and intermediate assets on our server are retained only as long as needed to complete the request and for short-term operational and abuse-prevention logs (up to 30 days), then deleted.
 
-- Your media is not automatically uploaded to us.
-- VideoVault does not sell your media or app data.
+## 3. Anonymous identifier and quota
 
-## 3. Permissions
+VideoVault does not require you to register an account with us. To enforce generation quotas and prevent abuse, the app uses an anonymous, app-generated identifier and Apple App Attest signals. This identifier is not your name, email address, or Apple Account, and we do not use it for advertising or cross-app tracking.
 
-Depending on the feature you use, VideoVault may request access to Photos, Files, the microphone, and media playback capabilities. You can manage permissions in iOS or iPadOS Settings. Denying a permission may prevent the related feature from working but does not prevent unrelated features from operating.
+## 4. Connecting TikTok, Instagram, or YouTube
 
-- **Photos.** Photos access is used only for user-initiated media import or export.
-- **Files.** Files access is used for user-selected import, export, backup, or restore.
-- **Microphone.** Microphone access is used only when you initiate audio recording.
+Posting is optional. If you connect a platform account, you authorize VideoVault through that platform's own sign-in (OAuth). We receive an access token and basic profile information (such as your username) from the platform. We use the token only to upload or post the specific video you ask us to post, and to show your connected account in the app.
 
-## 4. Video Studio local editing
+- We never receive or store your platform password.
+- We do not post anything without your explicit action in the app.
+- You can disconnect a platform at any time in the app or in that platform's settings. When you disconnect, we delete the stored token for that platform.
+- Content you post is governed by that platform's terms and privacy policy, and remains under your control there.
 
-Video Studio provides on-device editing tools:
+## 5. Purchases
 
-- Trim Video
-- Text Watermark
-- Logo Watermark
-- Hide Area
-- Crop Video
+Subscriptions and in-app purchases are processed by Apple through the App Store and StoreKit. We receive transaction and entitlement status needed to unlock features and credit generation quota. We do not receive your full payment card details.
 
-Editing is non-destructive and creates a new media file. Original imported files are not overwritten by these edits. VideoVault does not upload Video Studio projects or output files to a developer-operated server.
+## 6. Permissions
 
-## 5. Audio tools
+Depending on the feature you use, VideoVault may request access to Photos, Files, and the microphone. Photos and Files access is used for media you choose to import or export; microphone access is used only when you initiate recording. You can manage permissions in iOS Settings.
 
-VideoVault provides on-device audio tools:
+## 7. Web Import
 
-- Extract Audio
-- Trim Audio
-- Add Background Music
-- Adjust Volume
-- Record Audio
+Web Import uses Apple WebKit so you can browse websites in the app. Visiting a website sends requests to that website, which may store cookies and site data on your device and collect data under its own privacy policy. We do not receive or store your browsing history, and we do not use it for advertising or profiling. VideoVault does not bypass DRM, authentication, or access controls, and does not provide downloading of protected third-party streams.
 
-These tools process media locally on your device. Recordings you create are stored in the app’s local storage unless you choose to export or share them.
+## 8. Backup, sharing, and export
 
-## 6. Web Import
+Backup, restore, sharing, and export happen only when you initiate them, to destinations you choose (such as iCloud Drive or another app). Those destinations are governed by their own privacy practices.
 
-Web Import uses Apple WebKit / WKWebView so you can browse websites in the app.
+## 9. Analytics, advertising, and tracking
 
-- Normal website browsing may store cookies, cache, local storage, preferences, and session data on your device through WebKit.
-- Visiting a website sends requests to that website. VideoVault itself does not operate a server that receives or stores your browsing history.
-- VideoVault does not use browsing history for advertising or behavioral profiling.
-- Third-party websites may collect data according to their own privacy policies.
-- You may clear website data using the app’s available website-data clearing control.
+VideoVault does not include third-party advertising or cross-app tracking. Apple may provide us with aggregated App Store, purchase, and diagnostic information under Apple's own terms. Our server keeps the operational logs described in Section 2.
 
-## 7. Web media
+## 10. Data deletion
 
-When you play video on a website in Web Import, normal website video playback remains controlled by the website or provider.
+- Deleting the app removes locally stored media, projects, and settings in the app container.
+- Disconnecting a platform deletes its stored token (Section 4).
+- To request deletion of server-side records associated with your anonymous identifier, or of a support message, contact us at the address below. We will delete what we are not required to retain for billing, security, or legal reasons.
 
-VideoVault does not bypass DRM, authentication, access controls, or other technical protections. VideoVault does not provide a feature for downloading YouTube, TikTok, X, or other protected third-party streams.
+## 11. Children
 
-## 8. Playlist protection
+VideoVault is not directed to children. We do not knowingly collect personal information from children. If you believe a child has provided us information, contact us and we will delete it.
 
-Selected playlists may be protected with a local passcode. This is an access-control / passcode-protection feature stored on your device. It is intended to limit access to those playlists in VideoVault. It is not file-level cryptographic encryption of the underlying media files.
+## 12. Security
 
-## 9. Backup and restore
+Data in transit is encrypted. Access tokens and server records are protected with access controls. No method of transmission or storage is completely secure; protect your device and your platform accounts.
 
-Backup and restore happen only when you explicitly choose to export or restore a library backup. When you use Full Library Backup, VideoVault creates a backup locally on your device. You choose where to save it, such as iCloud Drive, On My iPhone/iPad, an external drive, or another file provider.
+## 13. Changes
 
-- Backup files can contain videos, audio files, recordings, playlists, and media metadata.
-- VideoVault does not upload backup contents to a developer-operated server.
-- External storage providers such as iCloud Drive or third-party Files providers are governed by their own privacy practices.
-- You are responsible for storing backup files in a trusted location and protecting access to them.
+We may update this policy as features change. The updated date will appear at the top of this page, and material changes will be reflected in the app or its App Store information when appropriate.
 
-## 10. Sharing and export
-
-Sharing and export are user-initiated. When you choose to share or export media, VideoVault uses the device’s system sharing and file services. Destinations you select are governed by those system services or apps and their own privacy practices. VideoVault does not operate a server that receives files you share or export.
-
-## 11. Purchases
-
-Lifetime Pro is a non-consumable in-app purchase processed by Apple through the App Store and StoreKit. VideoVault receives transaction and entitlement status needed to unlock or restore Pro features. We do not receive your full payment card details.
-
-## 12. Feedback and support email
-
-VideoVault does not automatically collect your email address. If you choose to email support, your email address and the information you include are transmitted through your email provider and received at [contact@videovault.de5.net](mailto:contact@videovault.de5.net). The address is routed to our support inbox through Cloudflare Email Routing.
-
-Support messages are used to answer your request, investigate bugs, improve the app, and maintain reasonable support records. Do not include private media unless you intentionally choose to share it. You may request deletion of a support message by contacting us.
-
-## 13. Analytics, advertising, and tracking
-
-VideoVault 1.0.1 does not include third-party advertising, cross-app tracking, or a developer-operated analytics service. Apple may provide developers with aggregated App Store, purchase, and diagnostic information under Apple’s own terms and privacy practices.
-
-## 14. App deletion, device changes, and data retention
-
-Deleting VideoVault may remove locally stored media, playlists, recordings, settings, and backups that exist only inside the app container on that device. External originals stored independently in Photos, Files, iCloud Drive, or another storage service are not deleted merely because VideoVault is deleted.
-
-Before deleting the app or changing devices, export a Full Library Backup to an external location if you want to keep a copy of your VideoVault library.
-
-- Local app data remains until you delete it in VideoVault, replace the library during restore, or delete the app.
-- Backup files you saved outside the app remain in the location you selected until you delete them.
-- Website data stored by WebKit remains on the device until you clear it with the app’s available control or until the app and its data are removed.
-- Support emails are kept only as reasonably needed for support, security, and legal recordkeeping.
-
-## 15. Children
-
-VideoVault is a general-purpose media utility and is not directed specifically to children. We do not knowingly collect personal information from children through a developer-operated account or server.
-
-Web Import can display third-party websites. Those websites may collect information according to their own privacy policies.
-
-## 16. Security
-
-VideoVault uses Apple platform protections and app sandboxing to help protect locally stored data. Playlist passcode protection is a local access-control feature. No storage or transmission method is completely secure, so protect your device, Apple Account, email account, passcode, and backup locations with appropriate security controls.
-
-## 17. Changes to this policy
-
-We may update this policy when VideoVault’s features or legal requirements change. The updated date will appear at the top of this page. Material changes will be reflected in the app or its App Store information when appropriate.
-
-## 18. Contact
+## 14. Contact
 
 Privacy and support questions: [contact@videovault.de5.net](mailto:contact@videovault.de5.net)
 
