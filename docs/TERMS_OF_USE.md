@@ -1,7 +1,9 @@
 # VideoVault Terms of Use
 
 **Effective date:** December 24, 2026  
-**Last updated:** December 24, 2026
+**Last updated:** December 27, 2026
+
+These Terms of Use apply to the VideoVault app. In these terms, “VideoVault,” “we,” “us,” and “our” mean the operator of the VideoVault application.
 
 ## 1. Acceptance
 

@@ -1,7 +1,9 @@
 # VideoVault Privacy Policy
 
 **Effective date:** December 24, 2026  
-**Last updated:** December 24, 2026
+**Last updated:** December 27, 2026
+
+This Privacy Policy applies to the VideoVault app. In this policy, “VideoVault,” “we,” “us,” and “our” mean the operator of the VideoVault application.
 
 VideoVault helps you create short videos with AI assistance and, only when you choose, post them to platforms you connect, such as TikTok, Instagram, and YouTube. Some features work entirely on your device; AI generation and platform posting use our servers and third-party services as described below. Features described here may not be available in every version of the app.
 
